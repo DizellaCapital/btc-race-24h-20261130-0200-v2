@@ -1,8 +1,8 @@
 # BTC Race 24H — v2
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/btc-race-24h-20261130-0200)
-[![dev PnL](https://img.shields.io/badge/dev%20PnL-%2B%2474.16-brightgreen)](https://make.fun/bounty/btc-race-24h-20261130-0200)
-[![status](https://img.shields.io/badge/status-dev%20verified-blue)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/DizellaCapital/btc-race-24h-20261130-0200-v2/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/DizellaCapital/btc-race-24h-20261130-0200-v2/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 Bot for [BTC Race 24H](https://make.fun/bounty/btc-race-24h-20261130-0200)
 (`btc-race-24h-20261130-0200`): trades Coinbase Wrapped BTC (CBBTC)
